@@ -1,0 +1,4 @@
+macbar
+fanctl
+*.o
+.DS_Store
